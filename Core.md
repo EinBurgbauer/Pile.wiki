@@ -1,4 +1,4 @@
-# Core
+## Description
 The core of Pile. Contains the main loop and takes care of Core Modules.
 
 ## Getters
