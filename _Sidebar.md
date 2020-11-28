@@ -1,5 +1,5 @@
 ## Guides
-* [Getting Started](https://github.com/EinBurgbauer/Pile/wiki/Implementing-Core-Modules)
+* [Getting Started](https://github.com/EinBurgbauer/Pile/wiki/Getting-Started)
 * [Implementing Core Modules](https://github.com/EinBurgbauer/Pile/wiki/Implementing-Core-Modules)
 
 ## Core
