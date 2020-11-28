@@ -1,0 +1,30 @@
+## Description
+Time lets you access and get many timing related values at the core of the framework.
+The time values are not necessarily equivalent to real time and will - in the worst case - slow down along side the application.
+
+## FPS Target and Minimum
+The game tries to run at the framerate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit.
+If the a frame is completed faster than the duration of a frame at this framerate, the thread will sleep for the remaining time.
+
+`Time.MinFPS` limits how much the game tries to catch up. The default vlaue is 20, setting it to 0 effectively removes a lower limit.
+If the actual delta time is higher than the duration of one frame at this framerate, RawDelta will be set to the later, thus the game will slow down. It's basically an upper limit to delta times.
+
+## Loop time
+`Time.Delta` is the time since the last frame.
+`Time.Duration` is basically all the accumulated delta time.
+These values are multiplied with `Time.Scale`. The raw values have a "Raw" prefix, like `Time.RawDelta`.
+
+So, for framerate independant operations, multiply values with `Time.Delta` or its raw version to keep it approximately the same
+```cs
+const int speed = 300;
+position.X =+ SPEED * directionInput * Time.Delta;
+```
+
+## Freeze
+`Time.Freeze(...)` can quite literally freezes the game for a given period of time.
+
+`Time.Delta` will be 0 while frozen and `Time.Duration` will not increase, just like when setting `TIme.Scale` to 0.
+But most importantly, `Game.Update()` will not be called at all (but `Game.Step()` still will be).
+
+## Interval
+Interval methods return true on or between a given interval. Userful for regular impulses for timing stuff, like spawning particles while walking.
