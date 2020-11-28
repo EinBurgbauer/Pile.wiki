@@ -6,7 +6,6 @@
 * [Core](https://github.com/EinBurgbauer/Pile/wiki/Core)
 * [EntryPoint](https://github.com/EinBurgbauer/Pile/wiki/EntryPoint)
 * [Game](https://github.com/EinBurgbauer/Pile/wiki/Game)
-
 * [Log](https://github.com/EinBurgbauer/Pile/wiki/Log)
 * [Time](https://github.com/EinBurgbauer/Pile/wiki/Time)
 * [Routine](https://github.com/EinBurgbauer/Pile/wiki/Routine)
@@ -24,11 +23,9 @@
 * [Mesh](https://github.com/EinBurgbauer/Pile/wiki/Mesh)
 * [Shader](https://github.com/EinBurgbauer/Pile/wiki/Shader)
 * [Material](https://github.com/EinBurgbauer/Pile/wiki/Material)
-
 * [Bitmap](https://github.com/EinBurgbauer/Pile/wiki/Bitmap)
 * [Batch2D](https://github.com/EinBurgbauer/Pile/wiki/Batch2D)
 * [Subtexture](https://github.com/EinBurgbauer/Pile/wiki/Subtexture)
-
 * [Charsets](https://github.com/EinBurgbauer/Pile/wiki/Charsets)
 * [Fonts](https://github.com/EinBurgbauer/Pile/wiki/Fonts)
 * [FontSize](https://github.com/EinBurgbauer/Pile/wiki/FontSize)
