@@ -9,7 +9,7 @@ public class ExampleGame : Game<ExampleGame>
   public float example;
 }
 
-typeof(ExampleGame.Instance); // equates to typeof(ExampleGame)
+ExampleGame.Instance.GetType(); // equates to typeof(ExampleGame)
 ExampleGame.Instance.example = 3;
 ```
 
