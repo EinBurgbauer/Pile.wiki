@@ -1,5 +1,6 @@
 Welcome to the Pile wiki!
 
-For a basic description and setup instructions, please refer to the [README](https://github.com/EinBurgbauer/Pile/blob/master/README.md).
+For a basic description, please refer to the [README](https://github.com/EinBurgbauer/Pile/blob/master/README.md).
+For setup instructions, see the [Getting Started](https://github.com/EinBurgbauer/Pile/wiki/Getting-Started) guide.
 
-This is still very much under construction. Currently, only the pages for Game, Core, Time & Log are available.
+This is still very much under construction.
