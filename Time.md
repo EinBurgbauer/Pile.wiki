@@ -3,7 +3,7 @@ Time lets you access and get many timing related values at the core of the frame
 The time values are not necessarily equivalent to real time and will - in the worst case - slow down along side the application.
 
 ## FPS Target and Minimum
-The game tries to run at the framerate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit.
+The game tries to run at the framerate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit, but remember that when `Core.Window.VSync` is enabled, the framerate might also be limited to (60, mostly) by that.
 If the a frame is completed faster than the duration of a frame at this framerate, the thread will sleep for the remaining time.
 
 `Time.MinFPS` limits how much the game tries to catch up. The default vlaue is 20, setting it to 0 effectively removes a lower limit.
