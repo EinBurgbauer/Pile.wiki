@@ -42,3 +42,4 @@
 * [Assets](https://github.com/EinBurgbauer/Pile/wiki/Assets)
 * [Packages](https://github.com/EinBurgbauer/Pile/wiki/Packages)
 * [Importer](https://github.com/EinBurgbauer/Pile/wiki/Importer)
+* [Packager](https://github.com/EinBurgbauer/Pile/wiki/Packager)
