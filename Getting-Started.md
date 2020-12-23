@@ -16,11 +16,10 @@ To use it:
 ## Basic Application
 First, you need to override `Game<T>`. `T` should be the class itself. This is used for nothing but supplying a reference to the active game instance with the right type.
 
-To run Pile (in `Run()`), simply run it with implementations of all core modules and your game. To do this, add implementation projects, like `Pile_OpenGL`, `Pile_SDL2` and `Pile_SoLoud` to your dependencies and create the instances. See `ExampleGame.Run`.
+To run Pile (in `Run()`), simply run it with and your game.
 
 ```cs
 using Pile;
-using Pile.Implementations;
 using System;
 
 namespace ExampleGameProject
@@ -37,13 +36,7 @@ namespace ExampleGameProject
     static Result<void> Run()
     {
       // Start pile with an instance of our game
-      Core.Run(
-        new SDL_System(),
-        new GL_Graphics(),
-        new SL_Audio(),
-        1280, 720,
-        new ExampleGame(),
-        "Example Game");
+      Core.Run(1280, 720, new ExampleGame(), "Example Game");
 
       return .Ok;
     }
