@@ -36,7 +36,7 @@ namespace ExampleGameProject
     static Result<void> Run()
     {
       // Start pile with an instance of our game
-      Core.Run(1280, 720, new ExampleGame(), "Example Game");
+      Try!(Core.Run(1280, 720, new ExampleGame(), "Example Game"));
 
       return .Ok;
     }
