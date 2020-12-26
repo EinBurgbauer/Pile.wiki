@@ -4,7 +4,7 @@ Pile depends on [JSON_Beef](https://github.com/Jonathan-Racaud/JSON_Beef) and ha
 To add Pile to your project:
 - add the projects you need to your workspace (right click on your project > add from installed../add existing project.. (depending on how you installed Pile)):
   - Pile (the main project), found in ./Pile/
-  - one Graphics, Audio and System implementation, found in ./Implementations/(list of all implementation projects)
+  - *exactly* one Graphics, Audio and System implementation, found in ./Implementations/(list of all implementation projects)
 - add those to your dependencies (right click on your project > Properties.. > General/Dependencies) by ticking the boxes of all related Pile projects
 
 Pile has its own entry point. While you can have your own main function (just ignoring EntryPoint), and start pile like shown in `Run()`, it might be  more convenient to use `Pile.EntryPoint`, especially when you are using `Packages`.
