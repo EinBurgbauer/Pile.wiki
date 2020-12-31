@@ -8,7 +8,7 @@ The assumption here is, that when you are making your game, you'll probably buil
 
 When `Log.SaveOnError` is `true`, the log will be prepended to a file "log.txt" in the `Core.System.UserPath` directory. The log calls made before this [and after the last error call] and the most recent error call up to a maximum of 64 (can be expanded to 512, see [Preprocessor Defines](https://github.com/EinBurgbauer/Pile/wiki/Preprocessor-Defines)) lines total will be saved. This file might be useful for user bug reports.
 
-You can also force-save the log record to a path of your choosing yourself using `Log.SaveToFile(String path)`. This behaves just like what `Log.SaveOnError` does.
+You can also force-save the log record to a path of your choosing yourself using `Log.SaveToFile(String path = logPath)`. This behaves just like what `Log.SaveOnError` does.
 
 ## Logging
 There are four types of logging calls, `Log.Debug`, `Log.Message`, `Log.Warning` and `Log.Error`. Each function takes in either a `String` or an ´Object´ to log.
