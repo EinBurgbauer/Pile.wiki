@@ -11,3 +11,5 @@ Core references all Core Modules, `Core.System`, `Core.Graphics` and `Core.Audio
 `Core.Run(...)` Is the function you run to start Pile. This has to be called before using Pile features that depend on Core module functionality, typically in your run or main function.It assignes and initalizes Core Modules (includes creating Input instance and creating/opening a window) among other things and then starts running the `Game` instance. This contains the core loop.
 
 `Core.Exit()` tells `Core` to stop running the `Game` instance the next time a loop is completed. This normally closes the application.
+
+`Core.FatalError(...)` and `Core.Assert(...)` behave like the `Runtime.` equivalents, but call `Log.Error(...)` before crashing. Depending on your configuration of `Log` this will also attempt to save the error log.
