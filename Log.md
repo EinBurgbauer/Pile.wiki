@@ -11,7 +11,7 @@ When `Log.SaveOnError` is `true`, the log will be prepended to a file "log.txt" 
 You can also force-save the log record to a path of your choosing yourself using `Log.SaveToFile(String path = logPath)`. This behaves just like what `Log.SaveOnError` does.
 
 ## Logging
-There are four types of logging calls, `Log.Debug`, `Log.Message`, `Log.Warning` and `Log.Error`. Each function takes in either a `String` or an ´Object´ to log.
+There are four types of logging calls, `Log.Debug`, `Log.Message`, `Log.Warning` and `Log.Error`. Each function takes in either a `String` or an `Object` to log.
 
 `Log.Debug` calles are automatically ignored when not building for DEBUG and will otherwise function just like a `Log.Message` call.
 
