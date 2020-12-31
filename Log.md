@@ -13,7 +13,7 @@ You can also force-save the log record to a path of your choosing yourself using
 ## Logging
 There are four types of logging calls, `Log.Debug`, `Log.Message`, `Log.Warning` and `Log.Error`. Each function takes in either a `String` or an ´Object´ to log.
 
-`Log.Debug` calles are automatically ignored when not building for DEBUG.
+`Log.Debug` calles are automatically ignored when not building for DEBUG and will otherwise function just like a `Log.Message` call.
 
 You may choose to ignore calls to `Log.Message` and `Log.Warning` respectively. See [Preprocessor Defines](https://github.com/EinBurgbauer/Pile/wiki/Preprocessor-Defines).
 
