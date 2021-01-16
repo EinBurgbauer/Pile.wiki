@@ -26,5 +26,8 @@ position.X =+ SPEED * directionInput * Time.Delta;
 `Time.Delta` will be 0 while frozen and `Time.Duration` will not increase, just like when setting `TIme.Scale` to 0.
 But most importantly, `Game.Update()` will not be called at all (but `Game.Step()` still will be).
 
+## FixFPS
+Disables variable timestep (which happens in any case when `TargetFPS == MinFPS`) and lets the game simulation run at a constant `Time.Delta`. The game will slow down when the real frame delta time is higher than the now constant `Time.Delta` as described in the section about `Time.MinFPS` above. Setting either `TargetFPS` or `MinFPS` to a value other than the values set in the `FixFPS` call, will the return the game to running a variable time step.
+
 ## Interval
 Interval methods return true on or between a given interval. Userful for regular impulses for timing stuff, like spawning particles while walking.
