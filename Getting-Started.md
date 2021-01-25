@@ -1,5 +1,5 @@
 ## Project Setup
-Pile depends on [JSON_Beef](https://github.com/Jonathan-Racaud/JSON_Beef) and has to be installed or added to the workspace.
+Pile depends on [Atma.Json](https://github.com/xposure/Atma.Json) which has to be installed or added to the workspace manually.
 
 To add Pile to your project:
 - add the projects you need to your workspace (right click on your project > add from installed../add existing project.. (depending on how you installed Pile)):
