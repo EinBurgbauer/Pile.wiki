@@ -44,7 +44,7 @@ namespace ExampleGameProject
     // This class contains some fundamental overridable methods which are called by Core
     protected override void Startup()
     {
-      Log.Message(Core.System.DataPath);
+      Log.Info(Core.System.DataPath);
     }
   }
 }
