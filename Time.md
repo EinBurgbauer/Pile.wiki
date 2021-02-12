@@ -6,8 +6,7 @@ The time values are not necessarily equivalent to real time and will - in the wo
 The game tries to run at the frame rate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit, but remember that when `Core.Window.VSync` is enabled, the frame rate might also be limited to (60, mostly) by that.
 If the a frame is completed faster than the duration of a frame at this frame rate, the thread will sleep for the remaining time.
 
-`Time.MinFPS` limits how much the game tries to catch up. The default vlaue is 20, setting it to 0 effectively removes a lower limit.
- It's basically an upper limit to delta times. The game will run at least at this theoretical frame rate, even when the actual frame rate is lower than that. Thus the game will slow down. If the actual delta time is higher than the duration of one frame at this frame rate, RawDelta will be set to the later. This should keep very high delta time values from breaking parts of the game.
+`Time.MinFPS` limits how much the game tries to catch up. The default value is 20, setting it to 0 effectively removes a lower limit. It's basically an upper limit to delta times. The game will run at least at this theoretical frame rate, even when the actual frame rate is lower than that. Thus the game will slow down. If the actual delta time is higher than the duration of one frame at this frame rate, `Time.RawDelta` will be set to the later. This should keep very high delta time values from breaking parts of the game.
 
 ## Loop time
 `Time.Delta` is the time since the last frame.

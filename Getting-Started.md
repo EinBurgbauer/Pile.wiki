@@ -1,3 +1,5 @@
+A complete minimal template project and other examples can also be found [here](https://github.com/EinBurgbauer/Pile/tree/master/Examples).
+
 ## Project Setup
 Pile depends on [Atma.Json](https://github.com/xposure/Atma.Json) which has to be installed or added to the workspace manually.
 
@@ -7,38 +9,30 @@ To add Pile to your project:
   - *exactly* one Graphics, Audio and System implementation, found in ./Implementations/(list of all implementation projects)
 - add those to your dependencies (right click on your project > Properties.. > General/Dependencies) by ticking the boxes of all related Pile projects
 
-Pile has its own entry point. While you can have your own main function (just ignoring EntryPoint), and start pile like shown in `Run()`, it might be  more convenient to use `Pile.EntryPoint`, especially when you are using `Packages`.
-To use it:
+Pile provides its own entry point from which your code will be run through `Game`. To set it up:
 - set your projects startup object (right click on your project > Properties... > General/Beef > General/Startup Object) to `Pile.EntryPoint`
 - you have to make sure your game class is included at all, since it is never referenced by Pile, with `[AlwaysInclude]`
-- use the static constructor to tell Pile what to do on startup (See example below). Make sure to register all your Importers (if any) in there as well.
+- use the static constructor to tell Pile what to do on startup (See example below).
+
+Finally, since Pile will automatically try to build assets for your projects if you have any, so you'll have to set `PileGame` as a project name alias (right click on your project > Properties... > General/Project > Project Name Aliases).
 
 ## Basic Application
 First, you need to override `Game<T>`. `T` should be the class itself. This is used for nothing but supplying a reference to the active game instance with the right type.
-
-To run Pile (in `Run()`), simply run it with and your game.
 
 ```cs
 using Pile;
 using System;
 
-namespace ExampleGameProject
+namespace Game
 {
   [AlwaysInclude]
   public class ExampleGame : Game<ExampleGame>
   {
     static this()
     {
-      // Register our function to be called on main
-      EntryPoint.GameMain = => Run;
-    }
-
-    static Result<void> Run()
-    {
-      // Start pile with an instance of our game
-      Try!(Core.Run(1280, 720, new ExampleGame(), "Example Game"));
-
-      return .Ok;
+      // Tell Pile to start this
+      EntryPoint.Preferences.createGame = () => new ExampleGame();
+			EntryPoint.Preferences.gameTitle = "Example Game";
     }
 
     // This class contains some fundamental overridable methods which are called by Core
