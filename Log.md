@@ -4,7 +4,9 @@ Log is an easy way to print things out or record them.
 ## Output options
 By default, when DEBUG is defined, `Log.PrintToConsole` is `true` and `Log.SaveOnError` is `false`. These defaults are flipped otherwise. These may be set at runtime.
 
-The assumption here is, that when you are making your game, you'll probably build is as a "Console Application" ([Your Project] right click > Properties.. > General/Project > TargetType) and when you are building for release, the TargetType will be "GUI Application" (meaning no additional console window will open).
+When `Log.PrintToConsole` is `true`, `Log` calls will be output into the console and, as long as you're building with DEBUG and use the IDE, also into the IDE's output window. So if you want to build your application as "GUI Application" you can just read the log messages from the IDE window without having an extra console window open.
+
+But if you want a clean, seperated log, you can also build your application as "Console Application" ([Your Project] right click > Properties.. > General/Project > TargetType) and view only those calls in the extra console window. In case you also want the console logging behaviour in RELEASE, manually force `Log.PrintToConsole = true;` for that, otherwise the console window will just be empty.
 
 When `Log.SaveOnError` is `true`, the log will be prepended to a file "log.txt" in the `Core.System.UserPath` directory. The log calls made before this [and after the last error call] and the most recent error call up to a maximum of `RecordLength` lines total will be saved. This file might be useful for user bug reports.
 
