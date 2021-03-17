@@ -8,7 +8,7 @@ When `Log.PrintToConsole` is `true`, `Log` calls will be output into the console
 
 But if you want a clean, seperated log, you can also build your application as "Console Application" ([Your Project] right click > Properties.. > General/Project > TargetType) and view only those calls in the extra console window. In case you also want the console logging behaviour in RELEASE, manually force `Log.PrintToConsole = true;` for that, otherwise the console window will just be empty.
 
-You can force-save the log record to a path of your choosing using `Log.SaveToFile(String path = logPath)`. `logPath` is a path to `log.txt` in the game's `System.UserPath`/save location.
+You can force-save the log record to a path of your choosing using `Log.SaveToFile(String path = logPath)`. `logPath` is a path to `log.txt` in the game's save location (`System.UserPath`).
 
 ## Logging
 There are four types of logging calls, `Log.Debug`, `Log.Info`, `Log.Warn` and `Log.Error`. Each function takes in either a `String` or an `Object` to log.
