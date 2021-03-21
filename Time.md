@@ -3,7 +3,7 @@ Time lets you access and get many timing related values at the core of the frame
 The time values are not necessarily equivalent to real time and will - in the worst case - slow down along side the application.
 
 ## FPS Target and Minimum
-The game tries to run at the frame rate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit, but remember that when `Core.Window.VSync` is enabled, the frame rate might also be limited to (60, mostly) by that.
+The game tries to run at the frame rate of `Time.TargetFPS`. The default value is 60, setting it to 0 removes an upper limit, but remember that when `System.Window.VSync` is enabled, the frame rate might also be limited to (60, mostly) by that.
 If the a frame is completed faster than the duration of a frame at this frame rate, the thread will sleep for the remaining time.
 
 `Time.MinFPS` limits how much the game tries to catch up. The default value is 20, setting it to 0 effectively removes a lower limit. It's basically an upper limit to delta times. The game will run at least at this theoretical frame rate, even when the actual frame rate is lower than that. Thus the game will slow down. If the actual delta time is higher than the duration of one frame at this frame rate, `Time.RawDelta` will be set to the later. This should keep very high delta time values from breaking parts of the game.
@@ -13,7 +13,7 @@ If the a frame is completed faster than the duration of a frame at this frame ra
 `Time.Duration` is basically all the accumulated delta time.
 These values are multiplied with `Time.Scale`. The raw values have a "Raw" prefix, like `Time.RawDelta`.
 
-So, for frame rate independant operations, multiply values with `Time.Delta` or its raw version to keep it approximately the same
+So, for frame rate independent operations, multiply values with `Time.Delta` or its raw version to keep it approximately the same
 ```cs
 const int speed = 300;
 position.X =+ SPEED * directionInput * Time.Delta;

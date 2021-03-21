@@ -31,8 +31,9 @@ namespace Game
     static this()
     {
       // Tell Pile to start this
-      EntryPoint.Preferences.createGame = () => new ExampleGame();
-			EntryPoint.Preferences.gameTitle = "Example Game";
+      EntryPoint.Config.createGame = () => new ExampleGame();
+      EntryPoint.Config.gameTitle = "example";
+			EntryPoint.Config.windowTitle = "Example Game";
     }
 
     // This class contains some fundamental overridable methods which are called by Core
@@ -43,5 +44,7 @@ namespace Game
   }
 }
 ```
+
+If you get any errors while compiling anything, make sure your project is set as startup project, and that it lists Pile and all implementation projects as dependencies.
 
 See [Core](https://github.com/EinBurgbauer/Pile/wiki/Core), [Game](https://github.com/EinBurgbauer/Pile/wiki/Game), [EntryPoint](https://github.com/EinBurgbauer/Pile/wiki/EntryPoint)

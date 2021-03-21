@@ -1,6 +1,6 @@
 ## Guides
 * [Getting Started](https://github.com/EinBurgbauer/Pile/wiki/Getting-Started)
-* [Implementing Core Modules](https://github.com/EinBurgbauer/Pile/wiki/Implementing-Core-Modules)
+* [Implementation Details](https://github.com/EinBurgbauer/Pile/wiki/Implementation-Details)
 
 ## Core
 * [Core](https://github.com/EinBurgbauer/Pile/wiki/Core)
@@ -8,9 +8,11 @@
 * [Game](https://github.com/EinBurgbauer/Pile/wiki/Game)
 * [Log](https://github.com/EinBurgbauer/Pile/wiki/Log)
 * [Time](https://github.com/EinBurgbauer/Pile/wiki/Time)
-* [Routine](https://github.com/EinBurgbauer/Pile/wiki/Routine)
 * [Compression](https://github.com/EinBurgbauer/Pile/wiki/Compression)
 * [Performance](https://github.com/EinBurgbauer/Pile/wiki/Performance)
+
+## Logic
+* [Routine](https://github.com/EinBurgbauer/Pile/wiki/Routine)
 
 ## System
 * [System](https://github.com/EinBurgbauer/Pile/wiki/System)
@@ -35,7 +37,8 @@
 ## Audio
 * [Audio](https://github.com/EinBurgbauer/Pile/wiki/Audio)
 * [AudioClip](https://github.com/EinBurgbauer/Pile/wiki/AudioClip)
-* [AudioSource](https://github.com/EinBurgbauer/Pile/wiki/AudioSource)
+* [GlobalSource](https://github.com/EinBurgbauer/Pile/wiki/GlobalSource)
+* [SpacialSource](https://github.com/EinBurgbauer/Pile/wiki/SpacialSource)
 * [MixingBus](https://github.com/EinBurgbauer/Pile/wiki/MixingBus)
 
 ## Assets
