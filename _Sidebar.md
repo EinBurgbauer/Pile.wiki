@@ -9,7 +9,7 @@
 * [Log](https://github.com/EinBurgbauer/Pile/wiki/Log)
 * [Time](https://github.com/EinBurgbauer/Pile/wiki/Time)
 * [Compression](https://github.com/EinBurgbauer/Pile/wiki/Compression)
-* [Performance](https://github.com/EinBurgbauer/Pile/wiki/Performance)
+* [Perf](https://github.com/EinBurgbauer/Pile/wiki/Perf)
 
 ## Logic
 * [Routine](https://github.com/EinBurgbauer/Pile/wiki/Routine)
