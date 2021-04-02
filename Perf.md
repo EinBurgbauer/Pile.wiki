@@ -1,7 +1,7 @@
 ## Description
 `Perf` manages frame based performance tracking tools like the `[PerfTrack]` attribute.
 
-Performance tracking of scopes and functions is only available if DEBUG is defined and is also disabled by default. Set `Perf.Track` to `true` to enable the collection of that data.
+Performance tracking of scopes and functions is only available if `DEBUG` is defined and is also disabled by default. Set `Perf.Track` to `true` to enable the collection of that data.
 
 The performance data is collected over the span of `Perf.TrackCollectionInterval` (counted in frames/loops, defaults to 30). After that, the accumulated time per tracked function or scope is averaged out to represent a single frame.
 
