@@ -10,7 +10,7 @@ To add Pile to your project:
 - add those to your dependencies (right click on your project > Properties.. > General/Dependencies) by ticking the boxes of all related Pile projects
 
 Pile provides its own entry point from which your code will be run through `Game`. To set it up:
-- set your projects startup object (right click on your project > Properties... > General/Beef > General/Startup Object) to `Pile.EntryPoint`
+- set your projects startup object (right click on your project > Properties... > General/Beef > General/Startup Object) to `Pile.Core`
 - you have to make sure your game class is included at all, since it is never referenced by Pile, with `[AlwaysInclude]`
 - use the static constructor to tell Pile what to do on startup (See example below).
 
@@ -31,9 +31,9 @@ namespace Game
     static this()
     {
       // Tell Pile to start this
-      EntryPoint.Config.createGame = () => new ExampleGame();
-      EntryPoint.Config.gameTitle = "example";
-			EntryPoint.Config.windowTitle = "Example Game";
+      Core.Config.createGame = () => new ExampleGame();
+      Core.Config.gameTitle = "example";
+			Core.Config.windowTitle = "Example Game";
     }
 
     // This class contains some fundamental overridable methods which are called by Core
@@ -47,4 +47,4 @@ namespace Game
 
 If you get any errors while compiling anything, make sure your project is set as startup project, and that it lists Pile and all implementation projects as dependencies.
 
-See [Core](https://github.com/EinBurgbauer/Pile/wiki/Core), [Game](https://github.com/EinBurgbauer/Pile/wiki/Game), [EntryPoint](https://github.com/EinBurgbauer/Pile/wiki/EntryPoint)
+See [Core](https://github.com/EinBurgbauer/Pile/wiki/Core), [Game](https://github.com/EinBurgbauer/Pile/wiki/Game)

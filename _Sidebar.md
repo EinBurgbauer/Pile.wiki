@@ -4,7 +4,6 @@
 
 ## Core
 * [Core](https://github.com/EinBurgbauer/Pile/wiki/Core)
-* [EntryPoint](https://github.com/EinBurgbauer/Pile/wiki/EntryPoint)
 * [Game](https://github.com/EinBurgbauer/Pile/wiki/Game)
 * [Log](https://github.com/EinBurgbauer/Pile/wiki/Log)
 * [Time](https://github.com/EinBurgbauer/Pile/wiki/Time)
