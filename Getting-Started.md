@@ -1,4 +1,4 @@
-A complete minimal template project and other examples can also be found [here](https://github.com/EinBurgbauer/Pile/tree/master/Examples).
+A complete minimal template project and other examples can also be found [here](https://github.com/EinScott/Pile/tree/master/Examples).
 
 ## Project Setup
 Pile depends on [Atma.Json](https://github.com/xposure/Atma.Json) which has to be installed or added to the workspace manually.
@@ -47,4 +47,4 @@ namespace Game
 
 If you get any errors while compiling anything, make sure your project is set as startup project, and that it lists Pile and all implementation projects as dependencies.
 
-See [Core](https://github.com/EinBurgbauer/Pile/wiki/Core), [Game](https://github.com/EinBurgbauer/Pile/wiki/Game)
+See [Core](https://github.com/EinScott/Pile/wiki/Core), [Game](https://github.com/EinScott/Pile/wiki/Game)
