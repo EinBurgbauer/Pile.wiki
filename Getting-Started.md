@@ -1,7 +1,7 @@
 A complete minimal template project and other examples can also be found [here](https://github.com/EinScott/Pile/tree/master/Examples).
 
 ## Project Setup
-Pile depends on [Atma.Json](https://github.com/xposure/Atma.Json) which has to be installed or added to the workspace manually.
+Pile depends on [bon](https://github.com/EinScott/Bon) which has to be installed or added to the workspace manually.
 
 To add Pile to your project:
 - add the projects you need to your workspace (right click on your project > add from installed../add existing project.. (depending on how you installed Pile)):
@@ -33,13 +33,13 @@ namespace Game
       // Tell Pile to start this
       Core.Config.createGame = () => new ExampleGame();
       Core.Config.gameTitle = "example";
-			Core.Config.windowTitle = "Example Game";
+      Core.Config.windowTitle = "Example Game";
     }
 
     // This class contains some fundamental overridable methods which are called by Core
     protected override void Startup()
     {
-      Log.Info(Core.System.DataPath);
+      Log.Info(System.DataPath);
     }
   }
 }

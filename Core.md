@@ -5,7 +5,7 @@ The core of Pile. Contains the main loop and takes care of Core Module initializ
 Defaults contains the default values for different constructors, such as the default `TextureFilter` for Textures.
 
 ## Getters
-`Core.Title` is the name of the application (set in `Config.gameTitle`), not necessarily the window title. While it is also used as the default window name, it shouldn't be used as the primary way to set it (See Window). Title is also used to create `System.UserPath` (for example `Documents/My Games/ExampleGame/`), thus should not change and be a rather constant application or project name. The window title should be set through `Config.windowTitle` (or `System.Window.SetTitle(...)` afterwards). See [EntryPoint](https://github.com/EinScott/Pile/wiki/EntryPoint).
+`Core.Title` is the name of the application (set in `Config.gameTitle`), not necessarily the window title. While it is also used as the default window name, it shouldn't be used as the primary way to set it (See Window). Title is also used to create `System.UserPath` (for example `Documents/My Games/ExampleGame/`), thus should not change and be a rather constant application or project name. The window title should be set through `Config.windowTitle` (or `System.Window.SetTitle(...)` afterwards).
 
 ## Members
 The `OnStart` event is called just before `Core.Run` is called. If any call returns `.Err` the application will exit directly. Note that `OnStart` is not called in `Packager` mode since the application will exit before that point.
@@ -13,7 +13,7 @@ The `OnStart` event is called just before `Core.Run` is called. If any call retu
 `Config` are the settings `Core.Run` will be run with. `Config.gameTitle` and `Config.createGame` have to be set during static initialization (or an `OnStart` callback). `Config.windowWidth` and `Config.windowHeight` defaults to 720p. Other options like `windowState` and `windowTitle` can be set optionally.
 
 ## Functions
-`Core.Run(...)` is the function run to start Pile. You won't have to interact with it since it will be called by `Main` automatically to start the game with the parameters set in `EntryPoint.Config`. This call has to happen before using Pile features that depend on Core Module functionality. It initializes Core Modules (includes creating/opening a window) among other things and then starts running the `Game` instance. This contains the core loop.
+`Core.Run(...)` is the function run to start Pile. You won't have to interact with it since it will be called by `Main` automatically to start the game with the parameters set in `Core.Config`. This call has to happen before using Pile features that depend on Core Module functionality. It initializes Core Modules (includes creating/opening a window) among other things and then starts running the `Game` instance. This contains the core loop.
 
 `Core.Exit()` tells `Core` to stop running the `Game` instance the next time a loop is completed. This closes the application.
 
